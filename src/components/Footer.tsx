@@ -2,14 +2,15 @@ import React from 'react';
 import { Ship, Mail, Phone, MapPin, Instagram, Facebook, Linkedin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
+import { Logo } from './Logo';
+
 export function Footer() {
   return (
     <footer className="bg-dark border-t border-white/10 pt-20 pb-10 px-6">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-gray-400">
         <div className="col-span-1 md:col-span-1">
-          <Link to="/" className="flex items-center gap-2 mb-6">
-            <Ship className="text-gold w-8 h-8" />
-            <span className="text-2xl font-extrabold tracking-tighter text-white">EXPORTA<span className="text-gold">RUTA</span></span>
+          <Link to="/" className="mb-6 block">
+            <Logo className="scale-75 origin-left" />
           </Link>
           <p className="text-sm leading-relaxed mb-6">
             Conectamos destinos, abrimos mercados. Soluciones logísticas integrales para el comercio internacional.

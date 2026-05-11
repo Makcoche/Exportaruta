@@ -113,7 +113,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
           <div className="flex-1">
             <img 
-              src="https://images.unsplash.com/photo-1494412574041-067df04da732?q=80&w=2670&auto=format&fit=crop"
+              src="/src/assets/images/regenerated_image_1778533757189.png"
               alt="International Shipping"
               className="w-full aspect-[4/5] object-cover grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-700 shadow-2xl"
               referrerPolicy="no-referrer"

@@ -4,6 +4,8 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Ship, Globe, ArrowRight } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 
+import { Logo } from './Logo';
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -31,14 +33,8 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 bg-gold rounded-sm flex items-center justify-center transform group-hover:rotate-12 transition-transform">
-            <Ship className="text-dark w-6 h-6" />
-          </div>
-          <div>
-            <span className="text-xl font-extrabold tracking-tighter text-white block leading-none">EXPORTA</span>
-            <span className="text-xl font-extrabold tracking-tighter text-gold block leading-none">RUTA</span>
-          </div>
+        <Link to="/" className="group">
+          <Logo />
         </Link>
 
         {/* Desktop Menu */}
